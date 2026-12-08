@@ -15,7 +15,7 @@
     "@types/chmodr": "1.0.3",
     "@types/fs-extra": "11.0.4",
     "@types/node": "24.19.2",
-    "typescript": "6.0.3"
+    "typescript": "7.0.2"
   },
   "dependencies": {
     "@actions/core": "^2.0.3",
