@@ -1,7 +1,7 @@
 {
   "name": "setup-k6-action",
   "version": "1.0.0",
-  "packageManager": "npm@10.9.2",
+  "packageManager": "npm@10.9.11",
   "description": "",
   "main": "index.js",
   "scripts": {
@@ -14,7 +14,7 @@
   "devDependencies": {
     "@types/chmodr": "1.0.3",
     "@types/fs-extra": "11.0.4",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "typescript": "6.0.3"
   },
   "dependencies": {
